@@ -28,8 +28,8 @@ Perfect for tracking expenses, organizing purchases, or building your own spend 
    ```bash
    pip install -r requirements.txt
 3. Run the app:
-python app.py
-- 
+   ```bash
+   python app.py
 4. Enter your OpenAI and Airtable API keys in the UI
 5. Upload a receipt and click Analyze
 
